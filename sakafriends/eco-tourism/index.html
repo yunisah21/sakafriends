@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sakafriends Memory - Kenangan Wisata</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="hero">
+        <div class="hero-content">
+          <h1><i class="fas fa-mountain-sun"></i> Sakafriends Memory</h1>
+          <p>Simpan kenangan wisata indahmu di satu tempat pribadi</p>
+        </div>
+      </div>
+
+      <div class="auth-card">
+        <div id="message"></div>
+
+        <div class="auth-tabs">
+          <button class="tab active" onclick="toggleForm('register')">
+            Daftar
+          </button>
+          <button class="tab" onclick="toggleForm('login')">Masuk</button>
+        </div>
+
+        <form id="registerForm" class="auth-form active">
+          <h2><i class="fas fa-user-plus"></i> Buat Akun Baru</h2>
+
+          <input
+            type="text"
+            id="regName"
+            placeholder="Nama / Username"
+            required
+          />
+          <input type="email" id="regEmail" placeholder="Email" required />
+          <input
+            type="password"
+            id="regPassword"
+            placeholder="Password"
+            required
+          />
+          <button type="submit" class="btn-primary">
+            <i class="fas fa-check"></i> Daftar Gratis
+          </button>
+        </form>
+
+        <form id="loginForm" class="auth-form">
+          <h2><i class="fas fa-sign-in-alt"></i> Masuk Akun</h2>
+
+          <input type="email" id="loginEmail" placeholder="Email" required />
+          <input
+            type="password"
+            id="loginPassword"
+            placeholder="Password"
+            required
+          />
+          <button type="submit" class="btn-primary">
+            <i class="fas fa-arrow-right"></i> Masuk Dashboard
+          </button>
+        </form>
+      </div>
+
+      <div class="demo-info">
+        <p><strong>papren</strong> Sakasisa</p>
+      </div>
+    </div>
+
+    <script src="server.js"></script>
+  </body>
+</html>
